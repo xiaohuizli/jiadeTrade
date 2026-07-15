@@ -1,5 +1,15 @@
 # Progress
 
+## 2026-07-15 — Public installation instructions
+
+- Last Updated: 2026-07-15
+- Current Objective: make setup steps copyable for GitHub users.
+- Status: complete
+- Files: `README.md`, `progress.md`.
+- Verification Evidence: `git diff --check` passed; clone URL, Windows/macOS/Linux setup, Codex login, model override, and first query are documented.
+- Blockers: none.
+- Recommended Next Step: keep installation commands synchronized with future CLI or model changes.
+
 ## 2026-07-15 — GitHub release preparation
 
 - Last Updated: 2026-07-15

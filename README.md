@@ -23,32 +23,39 @@ checkpoint、Reddit、StockTwits 或 Alpha Vantage。
 
 ## 从 GitHub 安装
 
-要求 Python 3.10+，并确保 `codex` 已安装且完成登录。
+其他用户需要准备 Python 3.10+ 和 Codex CLI。项目复用用户本机的 Codex
+登录，不需要另外填写 OpenAI API Key。
+
+Windows PowerShell：
 
 ```powershell
-git clone <repository-url>
-cd TradingAgents
+git clone https://github.com/xiaohuizli/jiadeTrade.git
+cd jiadeTrade
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -e .
 codex login
 codex --version
+.\.venv\Scripts\python.exe -m cli.main 000997
 ```
 
 macOS/Linux：
 
 ```bash
-git clone <repository-url>
-cd TradingAgents
+git clone https://github.com/xiaohuizli/jiadeTrade.git
+cd jiadeTrade
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -e .
 codex login
 codex --version
+python -m cli.main 000997
 ```
 
-不要提交本机 `.env`、缓存、报告或 Codex 登录信息。项目只调用用户本机已经
-登录的 Codex CLI。
+默认使用 `gpt-5.6-sol`。如果账户无法使用该模型，可复制 `.env.example` 为
+`.env`，把 `TRADINGAGENTS_CODEX_MODEL` 改为账户可用的模型；如果系统找不到
+`codex`，再设置 `TRADINGAGENTS_CODEX_CLI_PATH`。不要提交本机 `.env`、缓存、
+报告或 Codex 登录信息。
 
 ## 在 Codex 中使用
 
