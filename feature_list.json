@@ -1,0 +1,32 @@
+{
+  "features": [
+    {
+      "id": "a-share-query",
+      "name": "a-share-query",
+      "title": "Source-backed China A-share Codex multi-agent query",
+      "description": "Run a source-backed Codex multi-agent report from simplified China A-share ticker input.",
+      "status": "complete",
+      "dependencies": ["authenticated Codex CLI", "network access to market data sources"],
+      "done_criteria": [
+        "Six-digit Shanghai and Shenzhen A-share tickers resolve correctly",
+        "Simplified Chinese query input starts multi-agent analysis",
+        "Reports use source-backed context and disclose unavailable sources",
+        "Focused CLI and China A-share dataflow tests pass"
+      ]
+    },
+    {
+      "id": "github-release",
+      "name": "github-release",
+      "title": "Portable GitHub release for other Codex users",
+      "description": "Package the current implementation as a clean, documented repository for other Codex users.",
+      "status": "complete",
+      "dependencies": ["a-share-query"],
+      "done_criteria": [
+        "Repository-level Skill is stored under .agents/skills",
+        "Cross-platform setup and Codex usage are documented",
+        "Generated and private local files are ignored",
+        "A clean Git repository contains one verified initial commit"
+      ]
+    }
+  ]
+}
